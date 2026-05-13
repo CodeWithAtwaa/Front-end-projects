@@ -1,0 +1,52 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+section {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+section:first-child {
+  background-color: #eee;
+}
+section:nth-child(2) {
+  background-color: #777;
+}
+section:nth-child(3) {
+  background-color: #bbb;
+}
+section:last-child {
+  background-color: #ccc;
+}
+h3 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+h3 span {
+  background-color: white;
+  padding: 5px 10px;
+  border: none;
+  border-radius: 10px; 
+  position: relative;
+}
+
+.progress {
+  width: 500px;
+  height: 20px;
+  background-color: white;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  position: relative;
+}
+.progress span {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 100%;
+  background-color: indianred;
+  transition: width 0.3s linear;
+}

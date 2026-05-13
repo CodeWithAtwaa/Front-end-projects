@@ -1,0 +1,191 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  color: white;
+  font-family: sans-serif;
+}
+body {
+  background-color: #001;
+  overflow-x: hidden;
+}
+.container {
+  display: flex;
+  min-height: 100vh;
+}
+.menu {
+  background-color: #123;
+  width: 100px;
+  padding: 20px;
+  overflow: hidden;
+  transition: 0.3s width;
+  position: fixed;
+  height: 100vh;
+  top: 0;
+  left: 0;
+}
+.menu:hover {
+  width: 260px;
+}
+ul {
+  list-style: none;
+  height: 95%;
+  position: relative;
+}
+ul li a {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  text-decoration: none;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+.profile .img-box {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 3px solid #fff;
+  flex-shrink: 0;
+}
+.profile .img-box img {
+  width: 100%;
+}
+.profile h2 {
+  font-size: 20px;
+  text-transform: capitalize;
+}
+ul li a:hover,
+.active,
+.cards .card:hover,
+td:hover {
+  background-color: #ffffff55;
+}
+.logout {
+  position: absolute;
+  bottom: 50px;
+  width: 100%;
+}
+.logout a {
+  background-color: #a00;
+}
+ul li a i {
+  font-size: 30px;
+}
+ul li a p {
+  text-transform: capitalize;
+  text-align: center;
+}
+.content {
+  width: 100%;
+  margin-left: 100px;
+  padding: 20px;
+  transition: 0.3s margin-left;
+}
+.menu:hover ~ .content {
+  margin-left: 260px;
+}
+.content .title-info {
+  background-color: #0481ff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border-radius: 8px;
+}
+.cards {
+  margin: 20px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.cards .card {
+  background-color: #123;
+  height: 150px;
+  border-radius: 8px;
+  flex-basis: 150px;
+  flex-grow: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+.cards .card i {
+  font-size: 40px;
+}
+.cards .card .box {
+  text-align: center;
+}
+.cards .card .box span {
+  font-size: 30px;
+}
+table {
+  margin-top: 20px;
+  width: 100%;
+  text-align: center;
+  border-spacing: 8px;
+}
+table td,
+th {
+  background-color: #123;
+  height: 40px;
+  border-radius: 8px;
+}
+table th {
+  background-color: #0080ff;
+}
+table .price,
+table .count {
+  padding: 6px;
+  border-radius: 6px;
+}
+.price {
+  background-color: green;
+}
+.count {
+  background-color: gold;
+  color: black;
+}
+.toggle {
+  display: none;
+  position: fixed;
+  top: 15px;
+  left: 20px;
+  font-size: 25px;
+  cursor: pointer;
+  color: white;
+  background: none;
+  border: none;
+  z-index: 1000;
+}
+@media (max-width: 768px) {
+  .menu {
+    position: fixed;
+    left: -260px;
+    width: 260px;
+    height: 100%;
+    transition: 0.3s;
+}
+.menu.active {
+    left: 0;
+    background-color: #123;
+}
+.menu:hover {
+    width: 260px;
+  }
+  .content {
+    margin-left: 0;
+    padding-top: 60px;
+  }
+  .toggle {
+    display: block;
+  }
+}

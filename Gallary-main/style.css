@@ -1,0 +1,39 @@
+/* StartGeneral Rules */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+/* End General Rules */
+
+/* start container */
+.container {
+  width: 100%;
+}
+/* end container */
+
+/* start photos */
+.container .photos {
+  margin: 0 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 10px;
+}
+.container .photos img {
+  width: 100%;
+}
+/* end photos */
+
+/* start main */
+.container .main {
+  max-width: 100%;
+  margin: 10px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.container .main img {
+  width: 800px;
+  height: 250px;
+}
+/* end main */

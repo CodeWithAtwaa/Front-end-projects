@@ -1,0 +1,82 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+.contanier {
+  width: 80%;
+  margin: 50px auto;
+  background-color: #0142a4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 20px;
+}
+.contanier h1 {
+  color: white;
+  padding-top: 20px;
+  position: relative;
+}
+.contanier h1::after {
+  content: "";
+  position: absolute;
+  width: 50%;
+  height: 2px;
+  background-color: white;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.contanier .form {
+  margin-top: 30px;
+}
+.contanier .form .input,
+.contanier .form .send {
+  padding: 15px;
+  border: 0;
+  outline: 0;
+  border-radius: 5px;
+  margin: 5px;
+}
+.contanier .form .send {
+  background-color: #009688;
+  font-size: 15px;
+  text-transform: capitalize;
+  color: white;
+  cursor: pointer;
+}
+.contanier .time {
+  width: 80%;
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+.contanier .time span {
+  width: calc(100% / 4 - 10px);
+  background-color: chocolate;
+  padding: 15px;
+  margin: 5px;
+  text-align: center;
+  font-size: 1.5em;
+  color: white;
+}
+@media (max-width: 767px) {
+  .contanier {
+    width: 95%;
+    margin: 20px auto;
+    padding: 10px;
+  }
+  .contanier .form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .contanier .time span {
+    width: 45%;
+    margin: 5px;
+  }
+}

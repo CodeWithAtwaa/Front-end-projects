@@ -1,0 +1,33 @@
+.toggle {
+    width: 60px;
+    margin-left: 50px;
+    margin-top: 50px;
+}
+nav {
+    position: fixed;
+    display: none;
+    flex-direction: column;
+    margin-top: 10px;
+    background-color: #777;
+    width: 120px;
+    transition: 0.2s;
+}
+nav.open {
+    display: flex; 
+}
+nav a {
+    padding: 15px;
+    text-decoration: none;
+    text-transform: capitalize;
+    margin-bottom: 10px;
+    font-size: 20px;
+    color: white;
+    transition: 0.5s;
+    border-top: 1px solid #eee;
+}
+nav a:hover {
+    padding-left: 40px;
+}
+.close {
+    display: none; 
+}

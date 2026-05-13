@@ -1,0 +1,31 @@
+body {
+    height: 5000px;
+}
+
+.up {
+    position: fixed;
+    right: -50px;
+    bottom: 10px;
+    background-color: #0075ff;
+    color: white;
+    padding: 10px;
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+    font-weight: bold;
+    font-size: 12px;
+    font-family: serif;
+    cursor: pointer;
+    transition: 0.2s;
+    -webkit-transition: 0.2s;
+    -moz-transition: 0.2s;
+    -ms-transition: 0.2s;
+    -o-transition: 0.2s;
+}
+
+.up.show{
+    right: 10px;
+
+}
